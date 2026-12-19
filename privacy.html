@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策 · Life Management Backup</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#392d48;background:#f6f0f7 radial-gradient(#ded4e3 .8px,transparent 1px) 0 0/18px 18px;font:16px/1.85 system-ui,sans-serif}main{max-width:760px;margin:5vh auto;padding:16px}article{background:#fffdfa;border:1px solid #ded5e5;border-radius:24px;overflow:hidden;box-shadow:0 6px 0 #e6deec}header,section,footer{padding:22px clamp(20px,5vw,42px)}header{background:linear-gradient(120deg,#eee5f6,#e1d2ee);position:relative}svg{float:right;width:20%;max-width:94px}h1,h2{font-family:Georgia,'Noto Serif TC',serif;line-height:1.4}h1{font-size:clamp(26px,5vw,38px);margin:12px 0}h2{font-size:21px;color:#60437c;margin:12px 0 4px}p{margin:5px 0 18px}small{color:#654780;letter-spacing:.1em}a{color:#603784;text-underline-offset:4px}footer{border-top:1px dashed #d1c2e2}code{overflow-wrap:anywhere}a:focus-visible{outline:3px solid #946bb7}
+</style></head><body><main><article><header>
+<svg viewBox="0 0 100 110" aria-hidden="true" fill="none" stroke="#775394" stroke-width="2.5" stroke-linecap="round"><g transform="rotate(10 50 55)"><rect x="18" y="12" width="65" height="87" rx="8" fill="#fffdfa"/><path d="M28 13v85M10 30h14M10 50h14M10 70h14M53 83Q44 61 66 32"/><path fill="#cab4df" d="M55 61Q34 56 39 40Q54 44 55 61M54 71Q58 49 75 54Q73 70 54 71M61 41Q56 25 72 23Q75 34 61 41"/></g></svg>
+<small>Life Management Backup</small><h1>隱私權政策</h1></header><section>
+<p>本政策適用於 Life Management Backup 個人備份工具及其公開說明頁。</p>
+<h2>讀取範圍與用途</h2>
+<p>Google OAuth 範圍 <code>script.projects.readonly</code> 可讀取授權帳號有權存取的 Apps Script 專案。工具只向 Google Apps Script API 要求預先指定的三個專案內容，用於原始碼版本保存及復原。它不列舉其他專案，也不讀取試算表內容或指令碼屬性值。</p>
+<h2>處理與分享</h2>
+<p>GitHub Actions 執行環境會暫時處理原始碼。工具在寫入私人儲存庫前遮蔽已知格式的電子郵件、部署和帳本識別碼。自動遮蔽可能遺漏自由文字，請勿將私人資料寫進程式。只有具備儲存庫權限的人員及獲授權的服務可存取備份。</p>
+<p>本工具不出售 Google 使用者資料，不用於廣告或訓練通用 AI 模型。使用及轉移 Google API 所取得的資訊遵循 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括有限使用要求。</p>
+<h2>安全與保存期限</h2>
+<p>資料透過 HTTPS 傳輸。OAuth 更新權杖、用戶端設定及專案識別碼存放於 GitHub Actions 加密密鑰中，直到擁有者移除或替換。快照保留在私人 Git 歷史中，直到擁有者清除相關歷史或刪除儲存庫。</p>
+<h2>撤銷、刪除與聯絡</h2>
+<p>擁有者可停用 GitHub 工作流程、刪除備份密鑰，並在<a href="https://myaccount.google.com/connections">Google 帳戶</a>撤銷授權。撤銷不會自動清除過往快照。若需查詢或刪除資料，請透過 Google 授權畫面所列的支援電子郵件聯絡應用程式擁有者。</p>
+<p>公開頁面由 GitHub Pages 代管，不含追蹤程式或表單。網站連線紀錄依<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私權聲明</a>處理。</p></section>
+<footer><a href="./">應用程式首頁</a>　·　<a href="./privacy.html">隱私權政策</a></footer></article></main></body></html>
